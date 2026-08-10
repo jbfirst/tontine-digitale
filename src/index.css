@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette — inspirée des teintures indigo (bogolan) et de l'or/cauris (l'argent, la tontine) */
+  --color-paper: #f7f2e7;
+  --color-surface: #ffffff;
+  --color-ink: #211a14;
+  --color-indigo-900: #172038;
+  --color-indigo-700: #24365c;
+  --color-indigo-500: #3b5488;
+  --color-indigo-100: #e4e9f4;
+  --color-gold-600: #b8842a;
+  --color-gold-400: #d9a53f;
+  --color-gold-100: #f6e8c8;
+  --color-clay-600: #a8482c;
+  --color-clay-100: #f3ddd2;
+  --color-line: #e2d7c1;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Work Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+:root.dark {
+  --color-paper: #14181f;
+  --color-surface: #1d222b;
+  --color-ink: #ece5d8;
+  --color-indigo-900: #c7d4f5;
+  --color-indigo-700: #9db2e8;
+  --color-indigo-500: #7f97d6;
+  --color-indigo-100: #232a3d;
+  --color-gold-600: #e0ac4a;
+  --color-gold-400: #d9a53f;
+  --color-gold-100: #362c17;
+  --color-clay-600: #e0895a;
+  --color-clay-100: #3a231c;
+  --color-line: #2c313c;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
